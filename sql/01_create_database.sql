@@ -1,0 +1,10 @@
+SELECT VERSION();
+CREATE DATABASE IF NOT EXISTS healthcare_analytics;
+
+USE healthcare_analytics;
+SELECT DATABASE();
+
+DROP DATABASE IF EXISTS student;
+DROP DATABASE IF EXISTS sys;
+
+
